@@ -1,0 +1,56 @@
+{
+  "public_town_reference_lon_lat": [
+    37.12277,
+    -0.9393
+  ],
+  "reference_is_not_device_location": true,
+  "ellipsoid": "WGS84 a=6378137 m, inverse flattening=298.257223563",
+  "extent_method": "10000 m along centre meridian (Simpson integration of WGS84 M); 10000 m along centre latitude parallel (N*cos(phi)); rectangular lon/lat bbox, not a geodesic square",
+  "bounds_wsen": [
+    37.07784824,
+    -0.984518346,
+    37.16769176,
+    -0.894081642
+  ],
+  "meridian_height_m": 10000.000058544543,
+  "centre_parallel_width_m": 9999.999947147657,
+  "zoom_min": 13,
+  "zoom_max": 17,
+  "predicted_tiles_by_zoom": {
+    "13": {
+      "columns": 3,
+      "rows": 3,
+      "tiles": 9
+    },
+    "14": {
+      "columns": 5,
+      "rows": 5,
+      "tiles": 25
+    },
+    "15": {
+      "columns": 10,
+      "rows": 9,
+      "tiles": 90
+    },
+    "16": {
+      "columns": 18,
+      "rows": 18,
+      "tiles": 324
+    },
+    "17": {
+      "columns": 34,
+      "rows": 34,
+      "tiles": 1156
+    }
+  },
+  "predicted_total_tiles": 1604,
+  "estimated_png_average_bytes_range": [
+    4000,
+    40000
+  ],
+  "output_hard_stop_bytes": 200000000,
+  "source_download_cap_bytes": 67108864,
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "query": "[out:xml][timeout:180][maxsize:134217728];\n(\n  node(-0.984518346,37.07784824,-0.894081642,37.16769176);\n  way(-0.984518346,37.07784824,-0.894081642,37.16769176);\n  rel[\"type\"=\"multipolygon\"](-0.984518346,37.07784824,-0.894081642,37.16769176);\n);\n(._; >>;);\nout meta;\n",
+  "scope_note": "Nodes, ways and multipolygon relations; recurse down to complete member geometry. Route and administrative-boundary relations intentionally excluded; no rendered public raster tiles."
+}

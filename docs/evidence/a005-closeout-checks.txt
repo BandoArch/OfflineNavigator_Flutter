@@ -1,0 +1,35 @@
+A005 local milestone closeout: host checks, not an Android replay
+$ dart format --output=none --set-exit-if-changed lib test
+Formatted 21 files (0 changed) in 0.11 seconds.
+$ flutter analyze --no-pub (full result: a005-analysis.txt)
+flutter analyze: passed, no issues
+$ flutter test --no-pub --reporter expanded (full output: a005-flutter-tests.txt)
+00:08 +54: All tests passed!
+$ python tools/test_demo_mbtiles.py
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.043s
+
+OK
+$ python tools/test_thika_mbtiles.py
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.218s
+
+OK
+Source-checked Trojan Petrol Station lon/lat: (37.059706, -1.0444687)
+$ python tools/annotate_thika_previews.py
+$ git diff --check
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/features/map_viewing/library_home.dart', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'lib/features/map_viewing/map_screen.dart', LF will be replaced by CRLF the next time Git touches it
+$ sha256sum --check import-temp/a005-closeout-source-sha256.txt
+lib/features/map_viewing/library_home.dart: OK
+lib/features/map_viewing/map_screen.dart: OK
+lib/features/waypoints/waypoint.dart: OK
+lib/features/waypoints/waypoint_controller.dart: OK
+lib/features/waypoints/waypoint_markers.dart: OK
+lib/features/waypoints/waypoint_repository.dart: OK
+lib/features/waypoints/waypoint_screens.dart: OK
+test/waypoint_repository_test.dart: OK
+test/waypoint_widgets_test.dart: OK

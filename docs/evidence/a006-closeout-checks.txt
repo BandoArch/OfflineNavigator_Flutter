@@ -1,0 +1,137 @@
+A006 authorized local milestone closeout — host checks and staging audit
+
+Branch: master
+Verified entry HEAD / required commit parent:
+c4c2d24797b6ca523ce80a1198a2b2cfd8ce22c6
+The user authorized exactly one descriptive local A006 commit, including the
+small F01 reproducibility record. No push, new remote, history rewrite or A007.
+This is precommit evidence; final commit hash/parent/inventory/clean-tree checks
+are reported after creation, not embedded in the commit's own contents.
+
+Fresh closeout checks (all exit 0):
+- dart format --output=none --set-exit-if-changed lib test:
+  Formatted 29 files (0 changed), 0.19s.
+- flutter analyze --no-pub: No issues found (4.1s).
+- flutter test --no-pub --reporter expanded: 92 passed, 0 failures (00:17).
+  54 unchanged baseline + 25 A006 controller/model/settings + 12 UI + 1 storage.
+- python tools/test_demo_mbtiles.py: 2 passed (0.105s).
+- python tools/test_thika_mbtiles.py: 2 passed (0.307s).
+- python tools/annotate_thika_previews.py: success; original previews unchanged.
+- Python compile checks for all five new Kenol helpers: passed.
+- Existing accepted APK aapt permissions and merged XML audit: passed.
+  Coarse/fine; existing debug INTERNET and AndroidX signature permission only.
+  No background/FGS/wake-lock/notification/broad-storage permission.
+  Required bound helper exported=false, no foregroundServiceType.
+- git diff --check and git diff --cached --check: passed.
+  Normal Windows LF/CRLF advisories are not failures. Analyzer output's trailing
+  progress-line padding was trimmed in its evidence file; result unchanged.
+
+No application implementation/test/dependency/manifest change during closeout.
+No APK rebuild/install, new download/transfer, phone data access, permission or
+settings change, location query/injection, protected-reference write or A007.
+Historical successful build evidence remains a006-apk-build.txt (15.0s).
+
+Accepted source/test/config snapshot (32 files), unchanged at closeout:
+SHA-256 2f0e163d16394692c4b23c33ff123f709dfee12a73b0fae3c0fd0388c1e092c7
+Reproduction: all lib/**/*.dart and test/**/*.dart plus pubspec.yaml,
+pubspec.lock and android/app/src/main/AndroidManifest.xml; sorted by POSIX path;
+SHA256(concatenate(path UTF-8 + NUL + working-file bytes + NUL)).
+Entry fingerprints verified every other pre-existing tracked/intended file is
+unchanged; only README/A006 reports and selected A006 evidence were updated.
+All previous milestone reports/tests/maps/GIS inputs/tools/licenses preserved.
+No waypoint/map-library schema, private path or migration change.
+
+Existing accepted debug APK, local and ignored:
+build/app/outputs/flutter-apk/app-debug.apk — 231281978 bytes
+SHA-256 fe7ef7d3fb58553d6a17d219d429a53f784e0361d1a8f905490f0cce4ef1dc19
+Preserved original geographic data:
+assets/maps/thika_demo.mbtiles — 2121728 bytes
+SHA-256 0f19402dece1b41545e72795aa89ad3c0edd80d085a40d1033f9e038fcc52b2e
+assets/maps/synthetic_test.mbtiles — 512000 bytes
+SHA-256 7514d639fe71117368899e75db63456d541b2549731d80056c450ae3cf84b761
+gis/source/thika.osm — 1605671 bytes
+SHA-256 7a5a290476ee3f36ca0dfff5bfb5ed23be4654bdf7f5cfa9fa00dcadf32b5447
+
+Kenol bulk data preserved locally, byte-identical, ignored and NOT staged:
+build/field-tests/kenol_test.mbtiles — 13324288 bytes
+SHA-256 510f3070680b0c386a835376d09149cb516dda14c3e4c492630ee945898b40ab
+build/field-tests/kenol/source.osm — 3225050 bytes
+SHA-256 7f3193ea55d04ac96bcb6c1a061b7e47479c908e7e35030bd7acba73dbc0696f
+Derived vectors and temporary tests/logs remain under ignored build/field-tests/.
+No Flutter asset addition, deletion, payload commit or APK growth.
+Archive that directory before flutter clean if continued reproduction is needed.
+
+Staging audit:
+- Exact expected 44-file inventory: 6 modified + 38 added, no deletions.
+  22 A006 implementation/test/docs/evidence files + 22 F01 files.
+- Reviewed indexed contents match worktree (Git text normalization respected).
+- No APK/AAB, raw Kenol OSM/MBTiles/GeoPackages, private SQLite/journals,
+  credentials/keys, raw ADB logs, private screenshots or current user positions.
+- High-signal credential pattern scan and filename/size/content checks passed.
+- Intentional coordinates are public OSM/map bounds/centres and deterministic
+  synthetic test points, not collected user/device fixes.
+- Four attributed Kenol PNG previews contain public geography only; not phone
+  screenshots. QGZ has nine relative public-vector sources and only an empty
+  embedded QGIS style database, not a private application database.
+- No new remote configured; no push or history rewrite.
+
+Physical acceptance: USER-CONFIRMED on Samsung Galaxy A56 / Android 16,
+NOT independently reproduced by the agent. Real fix; accuracy/freshness; honest
+Thika outside-coverage refusal; Kenol Map Library import and device display;
+recenter; explicit follow and manual pan/zoom cancellation; Stop/restart
+positioning; recovery after backgrounding/screen timeout; airplane mode with
+Wi-Fi/mobile data disabled retaining live location/recenter and offline map.
+No satellite-only GNSS, physical-travel tracking or precise measurement claim.
+Permission/service/device failures remain primarily automated-test verified;
+full physical A004/A005 regression replay and direct SD-card import unverified.
+No exact user coordinates, private captures/databases or location logs collected.
+See docs/a006-validation.md for full acceptance/limitations and historical
+agent-observed deployment evidence; F01 JSON records remain historical.
+
+Modified baseline files (6):
+README.md
+android/app/src/main/AndroidManifest.xml
+lib/features/map_viewing/library_home.dart
+lib/features/map_viewing/map_screen.dart
+pubspec.lock
+pubspec.yaml
+
+Added files (38):
+docs/a006-f01-kenol-field-map.md
+docs/a006-validation.md
+docs/evidence/a006-analysis.txt
+docs/evidence/a006-apk-build.txt
+docs/evidence/a006-apk-permissions.txt
+docs/evidence/a006-closeout-checks.txt
+docs/evidence/a006-flutter-tests.txt
+docs/evidence/a006-python-tests.txt
+docs/evidence/a006-runtime-summary.txt
+gis/kenol/NOTICE.md
+gis/kenol/acquisition.json
+gis/kenol/android-transfer.json
+gis/kenol/importer-validation.txt
+gis/kenol/kenol.qgz
+gis/kenol/overpass-query.txt
+gis/kenol/plan.json
+gis/kenol/preservation.json
+gis/kenol/previews/kabati-z17.png
+gis/kenol/previews/kenol-centre-z17.png
+gis/kenol/previews/kenol-overview-z14.png
+gis/kenol/previews/zoom-samples.png
+gis/kenol/regression-checks.txt
+gis/kenol/render-manifest.json
+gis/kenol/source-inspection.json
+gis/kenol/validation.json
+lib/features/location/android_location_provider.dart
+lib/features/location/location_controller.dart
+lib/features/location/location_model.dart
+lib/features/location/location_widgets.dart
+test/location_controller_test.dart
+test/location_fakes.dart
+test/location_storage_isolation_test.dart
+test/location_widgets_test.dart
+tools/fetch_kenol.py
+tools/inspect_kenol.py
+tools/prepare_kenol.py
+tools/transfer_kenol.py
+tools/validate_kenol.py

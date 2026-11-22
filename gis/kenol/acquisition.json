@@ -1,0 +1,27 @@
+{
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "method": "POST",
+  "request_count": 1,
+  "retrieval_started_utc": "2026-11-15T14:05:15.758749+00:00",
+  "query_sha256": "b3252c5429742d36cbff7f5d1cff8611a0daf53e76c54c3d4c997310dac3dc10",
+  "license": "ODbL 1.0",
+  "attribution": "\u00a9 OpenStreetMap contributors",
+  "copyright_url": "https://www.openstreetmap.org/copyright",
+  "source_path": "build/field-tests/kenol/source.osm",
+  "http_status": 200,
+  "response_headers": {
+    "Server": "nginx",
+    "Date": "Sun, 15 Nov 2026 14:05:52 GMT",
+    "Content-Type": "application/osm3s+xml",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close"
+  },
+  "final_url": "https://overpass-api.de/api/interpreter",
+  "content_bytes": 3225050,
+  "sha256": "7f3193ea55d04ac96bcb6c1a061b7e47479c908e7e35030bd7acba73dbc0696f",
+  "osm_base_utc": "2026-11-15T14:04:05Z",
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "status": "complete",
+  "elapsed_seconds": 40.342,
+  "retrieval_finished_utc": "2026-11-15T14:05:56.101300+00:00"
+}

@@ -1,0 +1,58 @@
+A007 Android physical acceptance — USER-REPORTED, NOT agent-reproduced
+
+Device: Samsung Galaxy A56 / Android 16 (no identifier retained).
+The user supplied these physical results and authorized local A007 closeout:
+1. Updated A007 APK installed successfully with adb install -r.
+2. Waypoint backups UI opened with export/import actions.
+3. Empty database export completed: 0 waypoints, 109 bytes.
+4. Exported empty backup was readable; preview showed 0 records.
+5. Empty restore confirmed successfully without new records.
+6. Synthetic JSON backup transferred through ADB to Downloads.
+7. Synthetic preview: 2 records, 2 new, 0 identical, 0 conflicts.
+8. Restore succeeded; both synthetic waypoints appeared.
+9. Reimport preview: 2 records, 0 new, 2 identical, 0 conflicts.
+10. Duplicate restore left exactly two waypoints.
+11. Malformed fixture rejected with:
+    Malformed JSON or invalid UTF-8 backup. No saved data was changed.
+12. Both existing waypoints remained after the failed import.
+13. One synthetic waypoint renamed to A007 Conflict Test.
+14. Original-backup preview: 2 records, 0 new, 1 identical, 1 conflict.
+15. Confirmed restore preserved the edited name; no overwrite.
+16. Both waypoints, including the edited one, survived force-stop/restart.
+17. Populated export succeeded: 2 waypoints, 632 bytes; document provider
+    acknowledged write completion.
+18. New export was readable; preview: 2 records, 0 new, 2 identical, 0 conflicts.
+19. Confirming that restore left both saved waypoints unchanged.
+
+Counts/byte sizes are user-reported application results, not independently
+measured or byte-verified by the agent. Readable preview/round-trip acceptance
+is not a byte-for-byte comparison or long-term durability/fsync guarantee.
+Export success means provider write acknowledgement only.
+
+Cancellation and storage-provider failures remain primarily automated-test
+verified. Unusual Android document providers lack complete physical coverage.
+Direct SD-card import has NOT been physically tested. Map/GPS/marker regression
+combinations beyond specifically reported workflows are not a new full replay.
+Backup JSON is unencrypted and can contain sensitive locations/names/notes.
+
+Historical agent deployment attempt, before these subsequent user reports:
+adb get-state returned device; model query timed out at 150s, with one bounded
+15s retry also timing out. That guard stopped before install, launch, private
+fingerprint access, transfer or UI interaction. Those historical timeouts are
+not the current acceptance status and do not negate the later user results.
+
+This final closeout performed NO phone access, install, transfer, location or
+permission/settings query/change. No private waypoint database, fingerprint,
+private backup contents, exact device positions, personal screenshots, UI dumps
+or raw phone logs were accessed, exported, copied, modified or deleted.
+Synthetic manual fixtures remain excluded from Git; phone transfer/import above
+is user-reported, not an agent action. No regeneration/retransfer was needed.
+
+Existing host-built debug APK (unchanged, not rebuilt/reinstalled at closeout):
+build/app/outputs/flutter-apk/app-debug.apk
+231311210 bytes
+SHA-256 df9cac95910609100367f5b7139ec59021680ba3ae8c9198fc76814377ab7280
+This is the recorded host artifact fingerprint, not independent attestation of
+installed phone bytes or exported backup bytes. No production signing claim.
+
+See docs/a007-validation.md for the acceptance matrix and remaining limits.

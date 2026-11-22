@@ -1,0 +1,10 @@
+Final debug APK: aapt dump permissions
+package: com.example.offline_navigator
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.ACCESS_COARSE_LOCATION'
+uses-permission: name='android.permission.ACCESS_FINE_LOCATION'
+permission: com.example.offline_navigator.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission: name='com.example.offline_navigator.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+
+APK XML tree reviewed: geolocator helper enabled=true, exported=false; no foregroundServiceType.
+No background/foreground-service/wake-lock/notification/broad-storage permissions.

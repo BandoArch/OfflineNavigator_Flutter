@@ -1,0 +1,12 @@
+package: com.example.offline_navigator
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.ACCESS_COARSE_LOCATION'
+uses-permission: name='android.permission.ACCESS_FINE_LOCATION'
+permission: com.example.offline_navigator.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission: name='com.example.offline_navigator.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+
+Fresh closeout audit: PASS. Final APK and merged XML permission set unchanged.
+Required helper non-exported; no foregroundServiceType in APK or merged XML.
+No background/FGS/wake-lock/notification/broad-storage permission.
+Existing accepted build unchanged; no rebuild/install during closeout.
+APK SHA-256 df9cac95910609100367f5b7139ec59021680ba3ae8c9198fc76814377ab7280

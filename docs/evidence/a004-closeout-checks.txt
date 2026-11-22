@@ -1,0 +1,22 @@
+A004 local milestone closeout checks (host run; not Android runtime evidence)
+$ dart format --output=none --set-exit-if-changed lib test
+Formatted 14 files (0 changed) in 0.23 seconds.
+$ flutter analyze --no-pub
+Analyzing OfflineNavigator_Flutter...
+No issues found! (ran in 45.4s)
+$ flutter test --no-pub --reporter expanded (full output: a004-flutter-tests.txt)
+00:03 +30: All tests passed!
+$ python tools/test_demo_mbtiles.py
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.072s
+
+OK
+$ python tools/test_thika_mbtiles.py
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.243s
+
+OK
+Source-checked Trojan Petrol Station lon/lat: (37.059706, -1.0444687)
+$ python tools/annotate_thika_previews.py

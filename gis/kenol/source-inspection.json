@@ -1,0 +1,713 @@
+{
+  "source_sha256": "7f3193ea55d04ac96bcb6c1a061b7e47479c908e7e35030bd7acba73dbc0696f",
+  "object_counts": {
+    "node": 15669,
+    "way": 1239,
+    "relation": 0
+  },
+  "way_node_reference_count": 17297,
+  "missing_way_nodes": [],
+  "missing_relation_members": [],
+  "relation_types": {},
+  "highway_categories": {
+    "unclassified": 33,
+    "trunk": 10,
+    "secondary": 11,
+    "tertiary": 5,
+    "trunk_link": 8,
+    "residential": 677,
+    "track": 1,
+    "path": 6,
+    "service": 21
+  },
+  "tagged_waterways": {},
+  "timestamp_range_utc": [
+    "2009-06-04T15:17:10Z",
+    "2026-09-17T16:59:56Z"
+  ],
+  "named_features": [
+    {
+      "type": "node",
+      "id": "3097283695",
+      "tags": {
+        "name": "Kabati",
+        "place": "village"
+      },
+      "lon": 37.107665,
+      "lat": -0.953009,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "5126219523",
+      "tags": {
+        "name": "Bombay Inn",
+        "amenity": "fast_food"
+      },
+      "lon": 37.1338949,
+      "lat": -0.9369163,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "5126219526",
+      "tags": {
+        "name": "Shell",
+        "amenity": "fuel"
+      },
+      "lon": 37.0959768,
+      "lat": -0.9774749,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "5126247329",
+      "tags": {
+        "name": "Shell",
+        "amenity": "fuel"
+      },
+      "lon": 37.1601112,
+      "lat": -0.9296973,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "5126247330",
+      "tags": {
+        "name": "Gulf Energy",
+        "amenity": "fuel"
+      },
+      "lon": 37.1434398,
+      "lat": -0.9338896,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6140765579",
+      "tags": {
+        "name": "Shell",
+        "amenity": "fuel"
+      },
+      "lon": 37.1597773,
+      "lat": -0.9295188,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6210240749",
+      "tags": {
+        "name": "Thika Greens Golf Estate",
+        "leisure": "golf_course"
+      },
+      "lon": 37.0824722,
+      "lat": -0.9838839,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6210240751",
+      "tags": {
+        "name": "IVAS GARDENS KABATI",
+        "amenity": "restaurant"
+      },
+      "lon": 37.1100713,
+      "lat": -0.959732,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6210240752",
+      "tags": {
+        "name": "National Oil Corporation-Kabati",
+        "amenity": "fuel"
+      },
+      "lon": 37.110275,
+      "lat": -0.9573577,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6210240754",
+      "tags": {
+        "name": "Kabati Centre",
+        "shop": "mall"
+      },
+      "lon": 37.1074922,
+      "lat": -0.9526373,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6210240758",
+      "tags": {
+        "name": "Kabati Centre",
+        "amenity": "fuel"
+      },
+      "lon": 37.1057834,
+      "lat": -0.9508015,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6210281799",
+      "tags": {
+        "name": "Kabati Central Play Ground",
+        "leisure": "playground"
+      },
+      "lon": 37.1093548,
+      "lat": -0.955026,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6210281800",
+      "tags": {
+        "name": "Delmonte",
+        "amenity": "bar"
+      },
+      "lon": 37.1184818,
+      "lat": -0.9476568,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6210281801",
+      "tags": {
+        "name": "Chawaru Plaza",
+        "shop": "mall"
+      },
+      "lon": 37.1218196,
+      "lat": -0.944323,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6210281803",
+      "tags": {
+        "name": "Fort Hall Hotel",
+        "tourism": "hotel"
+      },
+      "lon": 37.1264339,
+      "lat": -0.941025,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6210281804",
+      "tags": {
+        "name": "Boncare",
+        "shop": "supermarket"
+      },
+      "lon": 37.123538,
+      "lat": -0.9392595,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6210281805",
+      "tags": {
+        "name": "Rubis",
+        "amenity": "fuel"
+      },
+      "lon": 37.1241274,
+      "lat": -0.9388088,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6210281806",
+      "tags": {
+        "name": "Kenol",
+        "amenity": "place_of_worship"
+      },
+      "lon": 37.124696,
+      "lat": -0.9392387,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6210281810",
+      "tags": {
+        "name": "Glory Filling Station",
+        "amenity": "fuel"
+      },
+      "lon": 37.1229485,
+      "lat": -0.9383443,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6210281812",
+      "tags": {
+        "name": "Gulf Energy Muranga Junction",
+        "amenity": "fuel"
+      },
+      "lon": 37.1228584,
+      "lat": -0.9370269,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6210281813",
+      "tags": {
+        "name": "Magomano Restaurant Kenol",
+        "amenity": "restaurant"
+      },
+      "lon": 37.123219,
+      "lat": -0.9369091,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6212995367",
+      "tags": {
+        "name": "St Charles Lwanga Kenol Catholic Parish",
+        "amenity": "place_of_worship"
+      },
+      "lon": 37.1215008,
+      "lat": -0.9355359,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6212995368",
+      "tags": {
+        "name": "Golden Palm Breeze",
+        "tourism": "hotel"
+      },
+      "lon": 37.1232682,
+      "lat": -0.9325505,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6212995369",
+      "tags": {
+        "name": "Santa More Gardens Hotel",
+        "amenity": "restaurant"
+      },
+      "lon": 37.1251821,
+      "lat": -0.9305665,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6212995370",
+      "tags": {
+        "name": "Kariguini Secondary School",
+        "amenity": "school"
+      },
+      "lon": 37.1142582,
+      "lat": -0.9237235,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6212995371",
+      "tags": {
+        "name": "Green Park Mutoho",
+        "amenity": "restaurant"
+      },
+      "lon": 37.1203,
+      "lat": -0.9032052,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6212995373",
+      "tags": {
+        "name": "Gulf Energy",
+        "amenity": "fuel"
+      },
+      "lon": 37.119055,
+      "lat": -0.8993251,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "6346921339",
+      "tags": {
+        "name": "Kenol",
+        "place": "town"
+      },
+      "lon": 37.1227711,
+      "lat": -0.9392976,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "7282595074",
+      "tags": {
+        "name": "Oriental Palace",
+        "amenity": "restaurant"
+      },
+      "lon": 37.1491587,
+      "lat": -0.9337745,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "7282595075",
+      "tags": {
+        "name": "Trotters",
+        "tourism": "hotel"
+      },
+      "lon": 37.1484669,
+      "lat": -0.933905,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "7282595076",
+      "tags": {
+        "name": "Total",
+        "amenity": "fuel"
+      },
+      "lon": 37.1396665,
+      "lat": -0.9348011,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "7282595077",
+      "tags": {
+        "name": "Total",
+        "amenity": "fuel"
+      },
+      "lon": 37.1390014,
+      "lat": -0.9349754,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "7282595078",
+      "tags": {
+        "name": "Small Villa Gardens",
+        "amenity": "restaurant"
+      },
+      "lon": 37.1375899,
+      "lat": -0.936171,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "7282595079",
+      "tags": {
+        "name": "Be Energy Petrol Station",
+        "amenity": "fuel"
+      },
+      "lon": 37.1340115,
+      "lat": -0.9360272,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "7282595080",
+      "tags": {
+        "name": "Meating Place",
+        "amenity": "restaurant"
+      },
+      "lon": 37.134425,
+      "lat": -0.9359463,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "7282595081",
+      "tags": {
+        "name": "Dananne",
+        "tourism": "hotel"
+      },
+      "lon": 37.131449,
+      "lat": -0.9367374,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "7282595082",
+      "tags": {
+        "name": "Kenol Post Office",
+        "amenity": "post_office"
+      },
+      "lon": 37.1252183,
+      "lat": -0.9378791,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "7282595083",
+      "tags": {
+        "name": "Equity Bank",
+        "amenity": "bank"
+      },
+      "lon": 37.1241112,
+      "lat": -0.9393812,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "7282605085",
+      "tags": {
+        "name": "Barclays",
+        "amenity": "bank"
+      },
+      "lon": 37.1250202,
+      "lat": -0.9400246,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "7282605086",
+      "tags": {
+        "name": "Chicken Inn/ Pizza Inn",
+        "amenity": "fast_food"
+      },
+      "lon": 37.1244722,
+      "lat": -0.9384515,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "7282605087",
+      "tags": {
+        "name": "Kenya Commercial Bank",
+        "amenity": "bank"
+      },
+      "lon": 37.1227166,
+      "lat": -0.935668,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "7872591802",
+      "tags": {
+        "name": "Shell",
+        "amenity": "fuel"
+      },
+      "lon": 37.0958646,
+      "lat": -0.9733628,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "7883773072",
+      "tags": {
+        "name": "County Supermarket",
+        "shop": "supermarket"
+      },
+      "lon": 37.1236734,
+      "lat": -0.9362115,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "10761837705",
+      "tags": {
+        "name": "TotalEnergies",
+        "amenity": "fuel"
+      },
+      "lon": 37.1456443,
+      "lat": -0.934624,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "11865937925",
+      "tags": {
+        "name": "Louize Simba Bar & Restaurant",
+        "amenity": "cafe"
+      },
+      "lon": 37.1225507,
+      "lat": -0.9403171,
+      "inside_requested_bounds": true
+    },
+    {
+      "type": "node",
+      "id": "12901749586",
+      "tags": {
+        "name": "Mitubiri",
+        "railway": "station"
+      },
+      "lon": 37.1361988,
+      "lat": -0.9957343,
+      "inside_requested_bounds": false
+    },
+    {
+      "type": "node",
+      "id": "12901751826",
+      "tags": {
+        "name": "Makuyu",
+        "railway": "station"
+      },
+      "lon": 37.1766371,
+      "lat": -0.8862242,
+      "inside_requested_bounds": false
+    },
+    {
+      "type": "way",
+      "id": "233303773",
+      "tags": {
+        "name": "Meru-Nairobi Highway",
+        "highway": "trunk",
+        "ref": "A2"
+      }
+    },
+    {
+      "type": "way",
+      "id": "248688776",
+      "tags": {
+        "name": "Old Road",
+        "highway": "secondary"
+      }
+    },
+    {
+      "type": "way",
+      "id": "288103398",
+      "tags": {
+        "name": "Embu-Nairobi Highway",
+        "highway": "trunk",
+        "ref": "A2"
+      }
+    },
+    {
+      "type": "way",
+      "id": "296609483",
+      "tags": {
+        "name": "Del Monte Kenya Pinneapple Farm",
+        "landuse": "farmland"
+      }
+    },
+    {
+      "type": "way",
+      "id": "468011844",
+      "tags": {
+        "name": "Muruka - Kandara Road",
+        "highway": "tertiary"
+      }
+    },
+    {
+      "type": "way",
+      "id": "663122948",
+      "tags": {
+        "name": "Meru-Nairobi Highway",
+        "highway": "trunk",
+        "ref": "A2"
+      }
+    },
+    {
+      "type": "way",
+      "id": "677841478",
+      "tags": {
+        "name": "Kenol",
+        "place": "town"
+      }
+    },
+    {
+      "type": "way",
+      "id": "705054428",
+      "tags": {
+        "name": "C71",
+        "highway": "secondary",
+        "ref": "C71"
+      }
+    },
+    {
+      "type": "way",
+      "id": "797884138",
+      "tags": {
+        "name": "Kenol Hospital",
+        "amenity": "hospital"
+      }
+    },
+    {
+      "type": "way",
+      "id": "1067565759",
+      "tags": {
+        "name": "Embu-Nairobi Highway",
+        "highway": "trunk"
+      }
+    },
+    {
+      "type": "way",
+      "id": "1067565761",
+      "tags": {
+        "name": "Embu-Nairobi Highway",
+        "highway": "trunk",
+        "ref": "A2"
+      }
+    },
+    {
+      "type": "way",
+      "id": "1311004831",
+      "tags": {
+        "name": "Embu-Nairobi Highway",
+        "highway": "trunk",
+        "ref": "A2"
+      }
+    },
+    {
+      "type": "way",
+      "id": "1311005435",
+      "tags": {
+        "name": "Embu-Nairobi Highway",
+        "highway": "trunk",
+        "ref": "A2"
+      }
+    },
+    {
+      "type": "way",
+      "id": "1499585304",
+      "tags": {
+        "name": "Kakuzi Timber"
+      }
+    },
+    {
+      "type": "way",
+      "id": "1499588374",
+      "tags": {
+        "name": "Kakuzi Plantation",
+        "landuse": "forest"
+      }
+    },
+    {
+      "type": "way",
+      "id": "1499588375",
+      "tags": {
+        "name": "Kakuzi Plantation",
+        "natural": "wood"
+      }
+    },
+    {
+      "type": "way",
+      "id": "1515321004",
+      "tags": {
+        "name": "Embu-Nairobi Highway",
+        "highway": "trunk"
+      }
+    },
+    {
+      "type": "way",
+      "id": "1515321005",
+      "tags": {
+        "name": "Embu-Nairobi Highway",
+        "highway": "trunk"
+      }
+    },
+    {
+      "type": "way",
+      "id": "1531409042",
+      "tags": {
+        "name": "Thika Greens Golf Estate",
+        "leisure": "golf_course"
+      }
+    },
+    {
+      "type": "way",
+      "id": "1531409048",
+      "tags": {
+        "name": "Thika Greens Golf Estate",
+        "leisure": "golf_course"
+      }
+    }
+  ]
+}

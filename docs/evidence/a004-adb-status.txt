@@ -1,0 +1,1 @@
+Historical A004 implementation check: the connected Android device had not authorized debugging at the time of this check. This is not current device status and does not contradict the later user-confirmed physical acceptance in the A004 validation report.

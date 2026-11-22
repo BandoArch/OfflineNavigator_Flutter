@@ -1,0 +1,4 @@
+A005 closeout host static analysis (curated command output; no Android replay)
+$ flutter analyze --no-pub
+Analyzing OfflineNavigator_Flutter...
+No issues found! (ran in 3.3s)

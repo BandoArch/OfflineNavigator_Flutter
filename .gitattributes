@@ -1,0 +1,8 @@
+# Immutable hashed geographic inputs and packages must survive Windows checkouts.
+*.osm -text
+*.mbtiles -text
+*.gpkg -text
+*.qgz -text
+*.png -text
+*.jpg -text
+*.ttf -text

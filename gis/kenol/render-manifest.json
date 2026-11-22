@@ -1,0 +1,194 @@
+{
+  "qgis": "3.44.15-Solothurn",
+  "gdal": "3130300",
+  "source_sha256": "7f3193ea55d04ac96bcb6c1a061b7e47479c908e7e35030bd7acba73dbc0696f",
+  "bounds_wsen": [
+    37.07784824,
+    -0.984518346,
+    37.16769176,
+    -0.894081642
+  ],
+  "layers": {
+    "green": {
+      "count": 43,
+      "names": [
+        "Del Monte Kenya Pinneapple Farm",
+        "Kakuzi Plantation",
+        "Thika Greens Golf Estate"
+      ],
+      "clipped_geopackage": "build/field-tests/kenol/layers/green.gpkg"
+    },
+    "water_areas": {
+      "count": 15,
+      "names": [],
+      "clipped_geopackage": "build/field-tests/kenol/layers/water_areas.gpkg"
+    },
+    "buildings": {
+      "count": 379,
+      "names": [],
+      "clipped_geopackage": "build/field-tests/kenol/layers/buildings.gpkg"
+    },
+    "streams": {
+      "count": 0,
+      "names": [],
+      "clipped_geopackage": "build/field-tests/kenol/layers/streams.gpkg"
+    },
+    "railway": {
+      "count": 3,
+      "names": [],
+      "clipped_geopackage": "build/field-tests/kenol/layers/railway.gpkg"
+    },
+    "roads": {
+      "count": 772,
+      "names": [
+        "C71",
+        "Embu-Nairobi Highway",
+        "Meru-Nairobi Highway",
+        "Muruka - Kandara Road",
+        "Old Road"
+      ],
+      "clipped_geopackage": "build/field-tests/kenol/layers/roads.gpkg",
+      "highway_categories": {
+        "unclassified": 33,
+        "trunk": 10,
+        "secondary": 11,
+        "tertiary": 5,
+        "trunk_link": 8,
+        "residential": 677,
+        "track": 1,
+        "path": 6,
+        "service": 21
+      }
+    },
+    "places": {
+      "count": 2,
+      "names": [
+        "Kabati",
+        "Kenol"
+      ],
+      "clipped_geopackage": "build/field-tests/kenol/layers/places.gpkg"
+    },
+    "named_points": {
+      "count": 43,
+      "names": [
+        "Barclays",
+        "Be Energy Petrol Station",
+        "Bombay Inn",
+        "Boncare",
+        "Chawaru Plaza",
+        "Chicken Inn/ Pizza Inn",
+        "County Supermarket",
+        "Dananne",
+        "Delmonte",
+        "Equity Bank",
+        "Fort Hall Hotel",
+        "Glory Filling Station",
+        "Golden Palm Breeze",
+        "Green Park Mutoho",
+        "Gulf Energy",
+        "Gulf Energy Muranga Junction",
+        "IVAS GARDENS KABATI",
+        "Kabati Central Play Ground",
+        "Kabati Centre",
+        "Kariguini Secondary School",
+        "Kenol",
+        "Kenol Post Office",
+        "Kenya Commercial Bank",
+        "Louize Simba Bar & Restaurant",
+        "Magomano Restaurant Kenol",
+        "Meating Place",
+        "National Oil Corporation-Kabati",
+        "Oriental Palace",
+        "Rubis",
+        "Santa More Gardens Hotel",
+        "Shell",
+        "Small Villa Gardens",
+        "St Charles Lwanga Kenol Catholic Parish",
+        "Thika Greens Golf Estate",
+        "Total",
+        "TotalEnergies",
+        "Trotters"
+      ],
+      "clipped_geopackage": "build/field-tests/kenol/layers/named_points.gpkg"
+    },
+    "named_areas": {
+      "count": 2,
+      "names": [
+        "Kakuzi Timber",
+        "Kenol Hospital"
+      ],
+      "clipped_geopackage": "build/field-tests/kenol/layers/named_areas.gpkg"
+    }
+  },
+  "zoom_min": 13,
+  "zoom_max": 17,
+  "tile_size": 256,
+  "metatile": 16,
+  "dpi": 96,
+  "geometry_repairs": {
+    "green": {
+      "invalid_before_clip": 0
+    },
+    "water_areas": {
+      "invalid_before_clip": 0
+    },
+    "buildings": {
+      "invalid_before_clip": 0
+    },
+    "streams": {
+      "invalid_before_clip": 0
+    },
+    "railway": {
+      "invalid_before_clip": 0
+    },
+    "roads": {
+      "invalid_before_clip": 0
+    },
+    "places": {
+      "invalid_before_clip": 0
+    },
+    "named_points": {
+      "invalid_before_clip": 0
+    },
+    "named_areas": {
+      "invalid_before_clip": 0
+    }
+  },
+  "qgis_extent_check_m": {
+    "centre_meridian_height": 10000.000058544529,
+    "east_west_geodesic_chord": 9999.99994687233
+  },
+  "schema": [
+    [
+      "table",
+      "metadata",
+      "CREATE TABLE metadata (name text, value text)"
+    ],
+    [
+      "table",
+      "tiles",
+      "CREATE TABLE tiles (zoom_level integer, tile_column integer, tile_row integer, tile_data blob)"
+    ],
+    [
+      "index",
+      "tile_index",
+      "CREATE UNIQUE INDEX tile_index on tiles (zoom_level, tile_column, tile_row)"
+    ],
+    [
+      "index",
+      "kenol_tile_lookup",
+      "CREATE UNIQUE INDEX kenol_tile_lookup ON tiles(zoom_level,tile_column,tile_row)"
+    ]
+  ],
+  "tiles_by_zoom": {
+    "13": 9,
+    "14": 25,
+    "15": 90,
+    "16": 324,
+    "17": 1156
+  },
+  "output": "build/field-tests/kenol_test.mbtiles",
+  "bytes": 13324288,
+  "sha256": "510f3070680b0c386a835376d09149cb516dda14c3e4c492630ee945898b40ab",
+  "export_and_normalization_seconds": 9.511
+}

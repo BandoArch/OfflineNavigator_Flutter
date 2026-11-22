@@ -1,0 +1,31 @@
+A005 historical agent-observed Android startup/schema checks (before user acceptance)
+
+Device class: Samsung SM-A566B, Android 16; authorized ADB connection.
+Device serial, transport ID and raw phone logs are intentionally omitted.
+
+Final APK: build/app/outputs/flutter-apk/app-debug.apk
+SHA-256: 19d7d689f198a51e5d8c49a8f0d53d7f9ccee169d5b2aad45a90faa2d7cd1fff
+adb install -r: Success (no uninstall or data-clear command).
+am start: Starting; running app process observed.
+run-as ls files/waypoints: waypoints.sqlite, 16384 bytes, private rw------- mode.
+The same private DB file remained present through the final replacement install.
+Read-only schema-only snapshot: user_version=1; application_id=ONWP;
+eight expected columns; quick_check=ok. No waypoint rows selected during
+inspection; the temporary private database snapshot was immediately removed.
+
+Final visual-access check: isKeyguardShowing=true; focus NotificationShade.
+Screen wake was attempted; no credential, keyguard bypass or lock-setting change.
+No valid A005 application screenshot retained. System/lock-screen capture discarded.
+
+PID-filtered final-startup logcat inspected: 553 lines.
+No unhandled Dart/SQLite exception, fatal app crash or local MBTiles tile error
+found in this snapshot. Android emitted ashmem pinning-deprecation and Skia
+optional font-customization-file diagnostics. No UI waypoint workflow or user
+creation/edit/deletion was exercised, so these logs cannot establish successful
+create/edit/delete/marker behavior.
+
+At this earlier snapshot, waypoint UI acceptance was pending due to keyguard.
+The user subsequently confirmed all seven core workflow results; see section G
+of docs/a005-validation.md. The agent did not observe or replay those actions.
+This startup snapshot is not current device status or operation-specific proof.
+No new screenshots or waypoint-operation logs were collected at closeout.

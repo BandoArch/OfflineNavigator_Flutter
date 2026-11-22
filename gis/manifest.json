@@ -1,0 +1,93 @@
+{
+  "qgis": "3.44.15-Solothurn",
+  "gdal": "3130300",
+  "source_sha256": "7a5a290476ee3f36ca0dfff5bfb5ed23be4654bdf7f5cfa9fa00dcadf32b5447",
+  "bounds": [
+    37.04403,
+    -1.05126,
+    37.0647,
+    -1.03553
+  ],
+  "layers": {
+    "green": {
+      "count": 116,
+      "names": [
+        "Flame Tree Bike Park",
+        "Gathiru Farm"
+      ]
+    },
+    "water_areas": {
+      "count": 0,
+      "names": []
+    },
+    "buildings": {
+      "count": 327,
+      "names": [
+        "Ngoi SuperMarket",
+        "PCEA Thika Town Church"
+      ]
+    },
+    "streams": {
+      "count": 4,
+      "names": [
+        "Komu"
+      ]
+    },
+    "roads": {
+      "count": 310,
+      "names": [
+        "Garissa Road",
+        "Meru-Nairobi Highway",
+        "Thika Road",
+        "Thika-Mang'u Road"
+      ]
+    },
+    "named_points": {
+      "count": 18,
+      "names": [
+        "COMRADE CHOMA ZONE",
+        "Club Wonderful",
+        "Family Garden Hotel",
+        "Garissa Road Nursery School",
+        "Garissa Road Special Unit",
+        "Mims Shop",
+        "Ngoi Supermarkets Ltd",
+        "Ngoingwa Business Center",
+        "Njomoko",
+        "PCEA NGOINGWA",
+        "Showers Of Grace Ministries",
+        "St Bernadette",
+        "TedMart Supermarket",
+        "The Garage",
+        "The hotel Wonderful",
+        "Trojan Petrol Station",
+        "jomoko mangu"
+      ]
+    },
+    "named_areas": {
+      "count": 6,
+      "names": [
+        "Gathiru Farm",
+        "Ngoi SuperMarket",
+        "Ngoigwa Estate",
+        "PCEA Thika Town Church",
+        "Thika Institute Of Business Studies",
+        "Total"
+      ]
+    }
+  },
+  "tiles_by_zoom": {
+    "14": 2,
+    "15": 6,
+    "16": 20,
+    "17": 48
+  },
+  "bytes": 2121728,
+  "sha256": "0f19402dece1b41545e72795aa89ad3c0edd80d085a40d1033f9e038fcc52b2e",
+  "parameters": {
+    "zoom_min": 14,
+    "zoom_max": 17,
+    "dpi": 96,
+    "metatile": 16
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "device_model": "SM-A566B",
+  "authorization_state": "device",
+  "local_path": "build/field-tests/kenol_test.mbtiles",
+  "remote_path": "/sdcard/Download/kenol_test.mbtiles",
+  "bytes": 13324288,
+  "sha256_local_and_phone": "510f3070680b0c386a835376d09149cb516dda14c3e4c492630ee945898b40ab",
+  "base_destination_preexisted": false,
+  "delivery": "PASS: adb push to unique staging, checksum, mv -n, final checksum",
+  "elapsed_seconds": 1.084,
+  "app_import_or_activation": "NOT PERFORMED: user must use Android Map Library",
+  "gps_acceptance": "NOT TESTED by this transfer",
+  "privacy": "No device location, UI capture, raw phone logs or private database accessed; no permission/settings changes"
+}

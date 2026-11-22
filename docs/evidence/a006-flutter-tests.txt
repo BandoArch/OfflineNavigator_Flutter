@@ -1,0 +1,94 @@
+00:00 +0: loading <workspace>/test/document_picker_test.dart
+00:00 +0: <workspace>/test/document_picker_test.dart: current picker single-file API returns bounded stream, never readAsBytes
+00:00 +1: <workspace>/test/document_picker_test.dart: picker cancellation and content URI without cache copy are handled
+00:00 +2: <workspace>/test/location_controller_test.dart: Android settings never enable notification, wake lock or stream timeouts
+00:00 +3: <workspace>/test/location_controller_test.dart: global WGS84 validity is separate from Mercator renderability
+00:00 +4: <workspace>/test/location_controller_test.dart: rejects malformed coordinates, accuracy, timestamps and mock reports without zero fallback
+00:00 +5: <workspace>/test/location_controller_test.dart: launch is opt-out: no permissions, services, stream or settings calls
+00:01 +6: <workspace>/test/location_storage_isolation_test.dart: foreground fixes never alter real waypoint SQLite bytes or bundled MBTiles; no history sidecar
+00:01 +7: <workspace>/test/location_storage_isolation_test.dart: foreground fixes never alter real waypoint SQLite bytes or bundled MBTiles; no history sidecar
+00:01 +8: <workspace>/test/location_storage_isolation_test.dart: foreground fixes never alter real waypoint SQLite bytes or bundled MBTiles; no history sidecar
+00:01 +9: <workspace>/test/location_storage_isolation_test.dart: foreground fixes never alter real waypoint SQLite bytes or bundled MBTiles; no history sidecar
+00:01 +10: <workspace>/test/location_storage_isolation_test.dart: foreground fixes never alter real waypoint SQLite bytes or bundled MBTiles; no history sidecar
+00:01 +11: <workspace>/test/location_storage_isolation_test.dart: foreground fixes never alter real waypoint SQLite bytes or bundled MBTiles; no history sidecar
+00:01 +12: <workspace>/test/location_storage_isolation_test.dart: foreground fixes never alter real waypoint SQLite bytes or bundled MBTiles; no history sidecar
+00:01 +13: <workspace>/test/location_storage_isolation_test.dart: foreground fixes never alter real waypoint SQLite bytes or bundled MBTiles; no history sidecar
+00:01 +14: <workspace>/test/location_storage_isolation_test.dart: foreground fixes never alter real waypoint SQLite bytes or bundled MBTiles; no history sidecar
+00:01 +15: <workspace>/test/location_storage_isolation_test.dart: foreground fixes never alter real waypoint SQLite bytes or bundled MBTiles; no history sidecar
+00:01 +16: <workspace>/test/location_storage_isolation_test.dart: foreground fixes never alter real waypoint SQLite bytes or bundled MBTiles; no history sidecar
+00:01 +17: <workspace>/test/location_storage_isolation_test.dart: foreground fixes never alter real waypoint SQLite bytes or bundled MBTiles; no history sidecar
+00:01 +18: <workspace>/test/location_storage_isolation_test.dart: foreground fixes never alter real waypoint SQLite bytes or bundled MBTiles; no history sidecar
+00:01 +19: <workspace>/test/location_controller_test.dart: stream errors and unexpected completion cancel updates and support retry
+00:01 +20: <workspace>/test/location_controller_test.dart: repeated enable coalesces and permission-dialog pause/resume never duplicates subscriptions
+00:01 +21: <workspace>/test/location_controller_test.dart: resume waits for provider cancellation before creating replacement stream
+00:01 +22: <workspace>/test/location_controller_test.dart: metadata timeout and service change during setup cannot start an obsolete request
+00:01 +23: <workspace>/test/location_controller_test.dart: unknown accuracy authorization does not fabricate a precise grant
+00:01 +24: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:01 +25: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:01 +26: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:01 +27: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:02 +28: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:02 +29: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +30: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +31: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +32: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +33: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +34: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +35: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +36: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +37: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +38: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +39: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +40: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +41: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +42: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +43: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +44: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +45: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +46: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +47: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +48: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +49: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +50: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:03 +51: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:04 +52: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:04 +53: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:04 +54: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:04 +55: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:04 +56: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:04 +57: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:04 +58: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:04 +59: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:04 +60: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:04 +61: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:04 +62: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:04 +63: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:04 +64: <workspace>/test/location_widgets_test.dart: launch and cancelled opt-in make no provider calls and preserve camera
+00:05 +65: <workspace>/test/map_switching_test.dart: keyed switch resets camera and disposes once; open/save failures retain working map
+00:05 +66: <workspace>/test/map_switching_test.dart: keyed switch resets camera and disposes once; open/save failures retain working map
+00:06 +67: <workspace>/test/map_switching_test.dart: keyed switch resets camera and disposes once; open/save failures retain working map
+00:06 +68: <workspace>/test/map_switching_test.dart: keyed switch resets camera and disposes once; open/save failures retain working map
+00:06 +69: <workspace>/test/map_switching_test.dart: keyed switch resets camera and disposes once; open/save failures retain working map
+00:06 +70: <workspace>/test/map_switching_test.dart: keyed switch resets camera and disposes once; open/save failures retain working map
+00:06 +71: <workspace>/test/map_switching_test.dart: keyed switch resets camera and disposes once; open/save failures retain working map
+00:06 +72: <workspace>/test/map_switching_test.dart: keyed switch resets camera and disposes once; open/save failures retain working map
+00:06 +73: <workspace>/test/waypoint_widgets_test.dart: new uses actual panned/rotated map center, saves numeric coordinates and geographic marker
+00:08 +74: <workspace>/test/waypoint_widgets_test.dart: new uses actual panned/rotated map center, saves numeric coordinates and geographic marker
+00:08 +75: <workspace>/test/waypoint_widgets_test.dart: new uses actual panned/rotated map center, saves numeric coordinates and geographic marker
+00:08 +76: <workspace>/test/waypoint_widgets_test.dart: new uses actual panned/rotated map center, saves numeric coordinates and geographic marker
+00:08 +77: <workspace>/test/location_widgets_test.dart: follow tracks new fixes but a real drag cancels it; local recenter remains distinct
+00:09 +78: <workspace>/test/waypoint_widgets_test.dart: case-insensitive FIND recenters within bounds; outside coverage stays honest
+00:09 +79: <workspace>/test/location_widgets_test.dart: manual interaction while acquiring cancels the pending first-fix camera jump
+00:09 +80: <workspace>/test/waypoint_widgets_test.dart: edit keeps identity; cancel and confirm deletion target only selected duplicate ID
+00:10 +81: <workspace>/test/waypoint_widgets_test.dart: edit keeps identity; cancel and confirm deletion target only selected duplicate ID
+00:10 +82: <workspace>/test/waypoint_widgets_test.dart: edit keeps identity; cancel and confirm deletion target only selected duplicate ID
+00:10 +83: <workspace>/test/waypoint_widgets_test.dart: edit keeps identity; cancel and confirm deletion target only selected duplicate ID
+00:12 +84: <workspace>/test/location_widgets_test.dart: opening waypoint routes pauses positioning; FIND remains independent and cancels follow
+00:12 +85: <workspace>/test/waypoint_widgets_test.dart: cancelled creation changes nothing; validation and failed-save retry retain form/map
+00:13 +86: <workspace>/test/waypoint_widgets_test.dart: cancelled creation changes nothing; validation and failed-save retry retain form/map
+00:13 +87: <workspace>/test/waypoint_widgets_test.dart: cancelled creation changes nothing; validation and failed-save retry retain form/map
+00:13 +88: <workspace>/test/location_widgets_test.dart: Home lifecycle and keyed map switching/deleting preserve waypoints, stop off-screen updates and re-evaluate coverage
+00:14 +89: <workspace>/test/location_widgets_test.dart: Home lifecycle and keyed map switching/deleting preserve waypoints, stop off-screen updates and re-evaluate coverage
+00:14 +90: <workspace>/test/location_widgets_test.dart: Home lifecycle and keyed map switching/deleting preserve waypoints, stop off-screen updates and re-evaluate coverage
+00:16 +91: <workspace>/test/waypoint_widgets_test.dart: same waypoint session survives keyed map switches and active import deletion
+00:17 +92: All tests passed!

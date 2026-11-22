@@ -1,0 +1,47 @@
+A006 Android evidence boundary — historical deployment and subsequent user report
+
+The deployment metadata below is agent-observed, NOT physical GPS acceptance.
+
+Device: authorized Samsung SM-A566B / Android 16 (device identifier omitted).
+Final APK: build/app/outputs/flutter-apk/app-debug.apk
+Bytes: 231281978
+SHA-256: fe7ef7d3fb58553d6a17d219d429a53f784e0361d1a8f905490f0cce4ef1dc19
+
+Final adb install -r: Success (return code 0); no uninstall/data clear.
+Existing files/waypoints/waypoints.sqlite fingerprint available before install;
+byte fingerprint matched immediately after final replacement installation.
+The fingerprint itself was not persisted. No rows were selected or DB copied.
+Launch command succeeded; app process present after startup check.
+Runtime coarse and fine location grants both remained false.
+Keyguard showing=true; no credentials entered or keyguard bypass attempted.
+No foreground-service true flag was seen in the startup services query. This is
+NOT verification of real location streaming or cancellation while enabled.
+The APK contains the required non-exported bound geolocator helper. Its binding
+was observed during the earlier superseded build's startup; it was not yet in
+the final build's initial five-second services snapshot. Neither snapshot is
+proof of the eventual location-enabled lifecycle behavior.
+
+No permission/settings changes, location/mock injection, personal coordinates,
+phone screenshots, raw runtime log collection, private DB copies, or phone-side
+map/waypoint mutations were performed by the agent for A006. Runtime command outputs were
+processed in memory into these non-sensitive statements, not stored wholesale.
+
+SUBSEQUENT USER-CONFIRMED acceptance: Samsung Galaxy A56 / Android 16.
+- Real fix and accuracy/freshness displayed.
+- Original Thika detected outside coverage; recenter/follow refused unmapped area.
+- Labeled 10 x 10 km QGIS Kenol MBTiles imported via Map Library.
+- Device position displayed correctly on Kenol; Recenter returned to device.
+- Follow enabled in coverage; manual pan/zoom disabled follow.
+- Stop removed panel; restarting positioning obtained a fresh fix.
+- Foreground positioning resumed after backgrounding and screen timeout.
+- Airplane mode, Wi-Fi/mobile data disabled: live location/recenter and usable
+  imported offline map still worked.
+These are user reports, not agent-reproduced observations. No exact user
+coordinates, private screenshots or location logs were collected for closeout.
+No satellite-only GNSS, physical-travel tracking or precise measurement accuracy
+claim. Permission denial/precision/service/device failures remain primarily
+automated-test verified; full A004/A005 physical regressions were not replayed.
+Earlier user-confirmed A003/A004/A005 acceptance remains historical.
+See docs/a006-validation.md for the acceptance matrix and remaining limitations.
+No new phone access, install, permission/settings change or location collection
+was performed during closeout.

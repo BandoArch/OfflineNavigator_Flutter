@@ -1,0 +1,123 @@
+A007 authorized local closeout — fresh host checks and user-reported acceptance
+
+Branch: master
+Verified entry HEAD / required commit parent:
+75bda44dc1193f061ff1ea2621a2b065d62bc9f7
+The user authorized exactly ONE descriptive local A007 commit. This is precommit
+verification evidence; final commit hash/parent/inventory/clean-tree results are
+reported after creation, not embedded in the commit's own contents.
+No push, remote addition/change, history rewrite, protected-project write or A008.
+
+Fresh closeout checks (all passed):
+- dart format --output=none --set-exit-if-changed lib test tools/make_waypoint_backup_demo.dart:
+  37 files, 0 changed, 0.22s, exit 0.
+- flutter analyze --no-pub: No issues found, 48.1s, exit 0.
+- flutter test --no-pub --reporter expanded: 139 passed, 0 failures, 00:13.
+  92 preserved A006 tests + 47 A007: 15 codec, 14 native repository/controller/
+  isolation, 11 document/transfer/adapter, 7 UI/integration.
+- python tools/test_demo_mbtiles.py: 2 passed, 0.090s.
+- python tools/test_thika_mbtiles.py: 2 passed, 0.240s.
+- python tools/annotate_thika_previews.py: success, originals byte-identical.
+- Final existing APK aapt permissions/XML and merged manifest: fresh audit PASS.
+  Same coarse/fine, debug INTERNET and app-specific AndroidX signature permission.
+  Non-exported geolocator helper, no FGS type. No background/FGS/wake-lock/
+  notification/broad-storage permissions; no new dependency/manifest changes.
+- git diff --check, staged whitespace and complete new-text audit: passed.
+  Normal LF/CRLF advisories are not failures; evidence copies trim CLI progress
+  padding only. Logs contain host tests/public source geography, not phone data.
+
+Historical build: flutter build apk --debug --no-pub passed in 34.2s.
+No closeout rebuild/install/phone access was needed; accepted implementation and
+APK remain unchanged. No backup export, fixture generation/transfer/import,
+permission/settings query/change or private waypoint/database access at closeout.
+
+Accepted source/test/config snapshot: 39 files
+SHA-256 1679b4431b9cf8201350928c2c8c99bd2b6ff47cd578dcfdde577ddd50246bfc
+Scope: all lib/**/*.dart, test/**/*.dart, pubspec.yaml, pubspec.lock and main
+AndroidManifest.xml; sorted POSIX path; SHA256(path UTF-8 + NUL + bytes + NUL).
+Matches the prior tested/built A007 checkpoint. Only README/A007 documentation/
+evidence changed during closeout. Backup format specification reviewed against
+implementation and preserved unchanged. Schema/version/initialization DDL,
+model/markers, dependencies/native config and existing CRUD remain preserved.
+
+Existing host-built A007 APK, ignored and excluded from staging:
+build/app/outputs/flutter-apk/app-debug.apk — 231311210 bytes
+SHA-256 df9cac95910609100367f5b7139ec59021680ba3ae8c9198fc76814377ab7280
+Preserved A006 APK, ignored:
+build/a007/baseline-a006-app-debug.apk — 231281978 bytes
+SHA-256 fe7ef7d3fb58553d6a17d219d429a53f784e0361d1a8f905490f0cce4ef1dc19
+These are host artifact fingerprints, not an attestation of installed phone bytes
+or independent byte verification of exported backup contents.
+
+Baseline/data preservation:
+- A006 baseline has 145 tracked files; only the original five intended A007
+  modifications below differ. All other 140 remain byte-identical, including
+  previous tests/evidence, location/map/library code, manifests/dependencies,
+  original maps/GIS inputs/provenance/licenses/tools. No reference-project writes.
+- Existing bundled Thika SHA-256:
+  0f19402dece1b41545e72795aa89ad3c0edd80d085a40d1033f9e038fcc52b2e
+- Existing synthetic map SHA-256:
+  7514d639fe71117368899e75db63456d541b2549731d80056c450ae3cf84b761
+- Existing Thika source SHA-256:
+  7a5a290476ee3f36ca0dfff5bfb5ed23be4654bdf7f5cfa9fa00dcadf32b5447
+- Ignored Kenol map/source remain retained, unchanged, never staged:
+  build/field-tests/kenol_test.mbtiles — 13324288 bytes,
+  510f3070680b0c386a835376d09149cb516dda14c3e4c492630ee945898b40ab
+  build/field-tests/kenol/source.osm — 3225050 bytes,
+  7f3193ea55d04ac96bcb6c1a061b7e47479c908e7e35030bd7acba73dbc0696f
+- Generated synthetic fixtures remain ignored; no user backup files read/hashed.
+  No flutter clean, asset changes or removal of retained bulk field data.
+
+Physical acceptance: USER-REPORTED on Samsung Galaxy A56 / Android 16,
+NOT agent-reproduced. Full 19-item matrix is in docs/a007-validation.md and
+runtime-summary evidence. Reported passes include adb install -r; backup UI;
+empty export 0/109 bytes, readable 0-record preview and empty restore; synthetic
+Downloads transfer and restore 2 records/2 new; repeat 0 new/2 identical with
+exactly two retained; malformed JSON rejection and both records preserved;
+rename to A007 Conflict Test, preview 1 identical/1 conflict and saved edit kept;
+both surviving force-stop/restart; populated export 2/632 bytes with provider
+write acknowledgement, readable 2-identical preview and unchanged restore.
+The earlier agent-side deployment timeout is historical, not current acceptance.
+
+Evidence limits:
+- Reported counts/sizes are not independently measured/export-byte verified.
+- Provider write acknowledgement is NOT a durability/fsync/cloud guarantee.
+- Cancellation/storage-provider failures primarily automated-test verified;
+  unusual-provider physical coverage incomplete; direct SD-card import NOT tested.
+- JSON backups are unencrypted and contain potentially sensitive saved locations.
+- No private DB, private backups, precise device coordinates, personal captures
+  or raw phone logs accessed/exported/modified/deleted/collected during closeout.
+
+Staging audit: exact original 23-file allowlist, 5 modified + 18 added; no deletes,
+renames or unrelated changes. No APKs, generated fixtures, personal JSON exports,
+map packages, raw GIS downloads, caches, private SQLite/sidecars, screenshots,
+raw ADB logs or high-signal credentials. Intentional source coordinates are
+public geography or deterministic synthetic tests, never collected user fixes.
+Review staged contents against worktree, not only filenames. No remote changes.
+
+Modified baseline files (5):
+.gitignore
+README.md
+lib/features/waypoints/waypoint_controller.dart
+lib/features/waypoints/waypoint_repository.dart
+lib/features/waypoints/waypoint_screens.dart
+
+Added files (18):
+docs/a007-validation.md
+docs/waypoint-backup-format.md
+docs/evidence/a007-analysis.txt
+docs/evidence/a007-apk-build.txt
+docs/evidence/a007-apk-permissions.txt
+docs/evidence/a007-closeout-checks.txt
+docs/evidence/a007-flutter-tests.txt
+docs/evidence/a007-format.txt
+docs/evidence/a007-python-tests.txt
+docs/evidence/a007-runtime-summary.txt
+lib/features/waypoints/waypoint_backup.dart
+lib/features/waypoints/waypoint_backup_documents.dart
+lib/features/waypoints/waypoint_backup_screen.dart
+test/waypoint_backup_documents_test.dart
+test/waypoint_backup_repository_test.dart
+test/waypoint_backup_test.dart
+test/waypoint_backup_widgets_test.dart
+tools/make_waypoint_backup_demo.dart

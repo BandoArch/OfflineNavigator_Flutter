@@ -1,0 +1,25 @@
+QGIS 3.44.15-Solothurn GDAL 3130300 Python 3.12.15 (main, Oct  2 2026, 17:29:02) [MSC v.1944 64 bit (AMD64)]
+providers ['3d', 'gdal', 'grass', 'model', 'native', 'pdal', 'project', 'qgis', 'script']
+algorithm native:tilesxyzmbtiles
+EXTENT Extent None
+ZOOM_MIN Minimum zoom 12
+ZOOM_MAX Maximum zoom 12
+DPI DPI 96
+BACKGROUND_COLOR Background color <QColor: RGBA 0, 0, 0, 0>
+ANTIALIAS Enable antialiasing True
+TILE_FORMAT Tile format 0
+QUALITY Quality (JPG only) 75
+METATILESIZE Metatile size 4
+OUTPUT_FILE Output None
+points True -1 ['osm_id', 'name', 'barrier', 'highway', 'ref', 'address', 'is_in', 'place', 'man_made', 'other_tags']
+['2977349429', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, '"natural"=>"tree"']
+['2977366123', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, '"natural"=>"tree"']
+lines True -1 ['osm_id', 'name', 'highway', 'waterway', 'aerialway', 'barrier', 'man_made', 'railway', 'z_order', 'other_tags']
+['97988621', 'Thika Road', 'trunk', NULL, NULL, NULL, NULL, NULL, 8, '"oneway"=>"yes","ref"=>"A2","surface"=>"asphalt"']
+['233060276', NULL, 'trunk_link', NULL, NULL, NULL, NULL, NULL, 28, '"bridge"=>"yes","layer"=>"1","surface"=>"concrete"']
+multipolygons True -1 ['osm_id', 'osm_way_id', 'name', 'type', 'aeroway', 'amenity', 'admin_level', 'barrier', 'boundary', 'building', 'craft', 'geological', 'historic', 'land_area', 'landuse', 'leisure', 'man_made', 'military', 'natural', 'office', 'place', 'shop', 'sport', 'tourism', 'other_tags']
+[NULL, '291293279', 'Thika Institute Of Business Studies', NULL, NULL, 'college', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, '"addr:city"=>"Thika","addr:street"=>"Thika Road"']
+[NULL, '293030982', NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'yes', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL]
+multilinestrings True -1 ['osm_id', 'name', 'type', 'other_tags']
+['11814687', NULL, 'route', '"ref"=>"A2","route"=>"road","wikidata"=>"Q85738818"']
+['13474291', 'A2 Thika-Garissa-International Border Liboi', 'route', '"network"=>"International Trunk Roads","operator"=>"Kenya National Highways Authority (KeNHA)","ref"=>"A3","route"=>"road","source:name"=>"Kenya Roads Board (KRB)","source:ref"=>"Kenya Roads Board (KRB); ENERGYDATA.INFO; World Bank Group","water"=>"A2 Thika-Garissa-International Border Liboy","wikidata"=>"Q65089078","wikipedia"=>"en:A3 road (Kenya)"']

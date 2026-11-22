@@ -1,0 +1,28 @@
+A006-F01 host checks; not physical GPS acceptance
+
+Analyzing OfflineNavigator_Flutter...
+No issues found! (ran in 5.0s)
+
+Existing Python checks (Thika preview attribution restored; original bytes preserved):
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.043s
+
+OK
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.232s
+
+OK
+Source-checked Trojan Petrol Station lon/lat: (37.059706, -1.0444687)
+
+Existing full Flutter suite final line:
+00:22 +92: All tests passed!
+
+Separate unchanged-production-importer test: 1 passed; importer-validation.txt.
+New Python helpers: py_compile PASS.
+Original tracked/intended files byte-identical: 123 / 123.
+QGIS project: nine relative paths, all resolve inside workspace.
+Source/test/config aggregate SHA-256: 2f0e163d16394692c4b23c33ff123f709dfee12a73b0fae3c0fd0388c1e092c7
+Existing APK unchanged: fe7ef7d3fb58553d6a17d219d429a53f784e0361d1a8f905490f0cce4ef1dc19
+No APK build/install, Git commit/push or app/data-schema/permission changes.

@@ -1,0 +1,126 @@
+# Credentials, APKs and local import staging
+.env
+.env.*
+*.jks
+*.keystore
+**/key.properties
+*.apk
+*.aab
+*.part
+*.staged
+/import-temp/
+/baseline-files.txt
+
+# Private waypoint databases and their journals/sidecars are never source data
+*.sqlite
+*.sqlite-*
+# Default user backup filenames can contain sensitive saved locations
+offline-navigator-waypoints-*.json
+
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Local Android SDK/Flutter paths and Gradle state
+/android/local.properties
+/android/.gradle/
+/android/captures/
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Project-local QGIS scratch/profile files (never source assets)
+/gis/temp/
+/gis/profile/
+/gis/*.qgz~
+/gis/*.qgs~
+**/*.gpkg-wal
+**/*.gpkg-shm
+
+# Widget Preview related
+.widget_preview/
+
+# Private local evidence and data: prefer dedicated ignored directories.
+/private/
+/local-data/
+/backups/
+/device-evidence/
+/screenshots/
+/imports/
+*.pem
+*.p12
+*.pfx
+*.idsig
+*.apks
+*.xapk
+*.db
+*.db-*
+*.sqlite3
+*.sqlite3-*
+*.mbtiles
+*.mbtiles-*
+!/assets/maps/synthetic_test.mbtiles
+!/assets/maps/thika_demo.mbtiles
+*.gpkg
+*.gpkg-*
+!/gis/layers/buildings.gpkg
+!/gis/layers/green.gpkg
+!/gis/layers/named_areas.gpkg
+!/gis/layers/named_points.gpkg
+!/gis/layers/roads.gpkg
+!/gis/layers/streams.gpkg
+!/gis/layers/water_areas.gpkg
+*backup*.json
+*waypoint*.json
+*logcat*
+*adb-log*
+*adb-devices*.txt
+*device-log*
+*phone-log*
+*phone-shot*
+*locked-screen*.png
+/android/.cxx/
+**/generated_plugin_registrant.dart
+/docs/evidence/a003-runtime-final.txt
+/docs/evidence/a002-device.png
+/docs/evidence/a002-pan.png
+/docs/evidence/a002-zoom.png

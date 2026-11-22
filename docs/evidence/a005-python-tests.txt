@@ -1,0 +1,16 @@
+A005 closeout Python validation (curated from a005-closeout-checks.txt)
+$ python tools/test_demo_mbtiles.py
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.043s
+
+OK
+$ python tools/test_thika_mbtiles.py
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.218s
+
+OK
+Source-checked Trojan Petrol Station lon/lat: (37.059706, -1.0444687)
+$ python tools/annotate_thika_previews.py
+Completed; previews match the A004 baseline.

@@ -1,0 +1,27 @@
+{
+  "head": "c4c2d24797b6ca523ce80a1198a2b2cfd8ce22c6",
+  "branch": "master",
+  "original_tracked_or_intended_file_count": 123,
+  "changed_original_files": [],
+  "all_original_files_byte_identical": true,
+  "original_hash_inventory": "build/field-tests/pre-kenol-snapshot.json",
+  "original_hash_inventory_sha256": "a7298daa92d8c3f468240d7ec366549957deb57d757b13a205d4078a3507ceb5",
+  "a006_source_test_config_file_count": 32,
+  "a006_source_test_config_sha256": "2f0e163d16394692c4b23c33ff123f709dfee12a73b0fae3c0fd0388c1e092c7",
+  "existing_apk_sha256": "fe7ef7d3fb58553d6a17d219d429a53f784e0361d1a8f905490f0cce4ef1dc19",
+  "apk_build_or_install_this_task": false,
+  "new_work_scope": [
+    "tools/*kenol*.py (five new data helpers)",
+    "gis/kenol/",
+    "docs/a006-f01-kenol-field-map.md",
+    "build/field-tests/ (ignored)"
+  ],
+  "unchanged_protected_data_sha256": {
+    "assets/maps/thika_demo.mbtiles": "0f19402dece1b41545e72795aa89ad3c0edd80d085a40d1033f9e038fcc52b2e",
+    "assets/maps/synthetic_test.mbtiles": "7514d639fe71117368899e75db63456d541b2549731d80056c450ae3cf84b761",
+    "gis/source/thika.osm": "7a5a290476ee3f36ca0dfff5bfb5ed23be4654bdf7f5cfa9fa00dcadf32b5447"
+  },
+  "commits_pushes_history_or_remotes_changed": false,
+  "staged_changes": false,
+  "phone_location_settings_permissions_private_data_accessed": false
+}
